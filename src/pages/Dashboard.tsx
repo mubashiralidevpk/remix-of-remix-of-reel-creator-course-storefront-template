@@ -115,7 +115,7 @@ export default function Dashboard() {
   }
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="portal-shell min-h-screen bg-background">
       <header className="border-b border-border/60">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 md:px-10">
           <Link to="/" className="font-display text-lg font-medium tracking-tight text-foreground">Zehni Safar</Link>
@@ -124,11 +124,13 @@ export default function Dashboard() {
       </header>
 
       <div className="mx-auto max-w-6xl px-6 py-10 md:px-10 md:py-14">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-highlight">Student portal</p>
-        <h1 className="font-display mt-3 text-3xl font-medium tracking-tight md:text-4xl">
-          {profile ? `Welcome, ${profile.full_name || "student"}` : "Your dashboard"}
-        </h1>
-        <p className="mt-3 text-sm text-muted-foreground">Your learning space for the Zehni Safar program.</p>
+        <section className="portal-intro">
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-highlight">Student portal</p>
+          <h1 className="font-display mt-3 text-3xl font-medium tracking-tight md:text-4xl">
+            {profile ? `Welcome, ${profile.full_name || "student"}` : "Your dashboard"}
+          </h1>
+          <p className="mt-3 text-sm text-muted-foreground">Your learning space for the Zehni Safar program.</p>
+        </section>
         {error && <p role="alert" className="mt-6 rounded-lg border border-destructive/40 p-4 text-sm text-destructive">{error}</p>}
 
         {profile?.enrollment_status === "pending" && (

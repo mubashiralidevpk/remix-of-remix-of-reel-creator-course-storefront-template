@@ -141,7 +141,7 @@ export default function Lesson() {
   if (loading) return <main className="flex min-h-screen items-center justify-center text-sm text-muted-foreground">Loading lesson…</main>;
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="portal-shell min-h-screen bg-background">
       <header className="border-b border-border/60">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-5">
           <Link to="/dashboard" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4" />Student dashboard</Link>

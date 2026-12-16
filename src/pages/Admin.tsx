@@ -198,7 +198,7 @@ export default function Admin() {
   if (loading) return <main className="flex min-h-screen items-center justify-center text-sm text-muted-foreground">Loading instructor workspace…</main>;
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="portal-shell min-h-screen bg-background">
       <header className="border-b border-border/60">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
           <Link to="/" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4" />Program landing</Link>
@@ -210,14 +210,16 @@ export default function Admin() {
         </div>
       </header>
       <div className="mx-auto max-w-7xl px-6 py-8 md:py-12">
-        <p className="text-xs font-medium uppercase tracking-[0.18em] text-highlight">Instructor suite</p>
-        <h1 className="font-display mt-3 text-3xl font-medium md:text-4xl">Manage your program</h1>
-        <p className="mt-2 text-sm text-muted-foreground">Students, weekly lessons, quizzes, and educational self-reflection tools.</p>
+        <section className="portal-intro">
+          <p className="text-xs font-medium uppercase tracking-[0.18em] text-highlight">Instructor suite</p>
+          <h1 className="font-display mt-3 text-3xl font-medium md:text-4xl">Manage your program</h1>
+          <p className="mt-2 text-sm text-muted-foreground">Students, weekly lessons, quizzes, and educational self-reflection tools.</p>
+        </section>
         {error && <p role="alert" className="mt-6 rounded-lg border border-destructive/40 p-4 text-sm text-destructive">{error}</p>}
         {notice && <p role="status" className="mt-6 rounded-lg border border-highlight/40 p-4 text-sm text-highlight">{notice}</p>}
 
         <Tabs defaultValue="overview" className="mt-8">
-          <TabsList className="h-auto flex-wrap justify-start">
+          <TabsList className="portal-tabs h-auto flex-wrap justify-start gap-1">
             <TabsTrigger value="overview"><BarChart3 className="mr-2 h-4 w-4" />Overview</TabsTrigger>
             <TabsTrigger value="students"><Users className="mr-2 h-4 w-4" />Students</TabsTrigger>
             <TabsTrigger value="curriculum"><BookOpen className="mr-2 h-4 w-4" />Curriculum</TabsTrigger>

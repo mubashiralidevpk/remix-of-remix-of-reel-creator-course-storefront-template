@@ -133,7 +133,7 @@ const Index = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="landing-page min-h-screen bg-background">
       {/* Nav */}
       <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6 md:px-10">
         <div className="flex items-center gap-2.5">
@@ -161,14 +161,14 @@ const Index = () => {
       </header>
 
       {/* Hero */}
-      <section className="mx-auto max-w-6xl px-6 pb-20 pt-14 md:px-10 md:pb-28 md:pt-24">
+      <section className="landing-hero mx-auto max-w-6xl px-6 pb-20 pt-14 md:px-10 md:pb-28 md:pt-24">
         <div className="grid items-center gap-14 md:grid-cols-[1.15fr_1fr]">
           <div>
             <p className="text-xs font-medium uppercase tracking-[0.22em] text-highlight">
               Six months · Live weekend classes
             </p>
             <h1 className="font-display mt-5 text-4xl font-medium leading-[1.1] tracking-tight text-foreground md:text-6xl">
-              A calmer, clearer relationship with your own mind.
+              A calmer, <em>clearer</em> relationship with your own mind.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
               {PROGRAM_NAME} is a structured online mental health program. One live
@@ -179,7 +179,7 @@ const Index = () => {
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <a
                 href="#enroll"
-                className="inline-flex items-center gap-2 rounded-full bg-highlight px-6 py-3 text-sm font-semibold text-highlight-foreground transition-opacity hover:opacity-90"
+                className="landing-cta inline-flex items-center gap-2 rounded-full bg-highlight px-6 py-3 text-sm font-semibold text-highlight-foreground transition-opacity hover:opacity-90"
               >
                 Join the next cohort
                 <ArrowRight className="h-4 w-4" />
@@ -200,7 +200,7 @@ const Index = () => {
           </div>
 
           {/* Profiling preview */}
-          <div className="rounded-2xl border border-border bg-card p-6 md:p-7">
+          <div className="profile-preview rounded-2xl border border-border bg-card p-6 md:p-7">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
@@ -269,7 +269,7 @@ const Index = () => {
       </section>
 
       {/* How it works */}
-      <section className="mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
+      <section className="landing-section mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
         <h2 className="font-display text-2xl font-medium tracking-tight text-foreground md:text-3xl">
           How the program runs
         </h2>
@@ -285,7 +285,7 @@ const Index = () => {
       </section>
 
       {/* Curriculum */}
-      <section id="curriculum" className="mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
+      <section id="curriculum" className="landing-section mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="font-display text-2xl font-medium tracking-tight text-foreground md:text-3xl">
             The six months, month by month
@@ -308,7 +308,7 @@ const Index = () => {
       </section>
 
       {/* Enroll */}
-      <section id="enroll" className="mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
+      <section id="enroll" className="landing-section mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
         <div className="rounded-2xl border border-border bg-card px-8 py-14 md:px-16 md:py-16">
           <div className="grid items-center gap-12 md:grid-cols-[1fr_auto]">
             <div>
@@ -354,7 +354,7 @@ const Index = () => {
       </section>
 
       {/* Instructor */}
-      <section className="mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
+      <section className="landing-section mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
         <div className="grid gap-8 md:grid-cols-[auto_1fr] md:gap-12">
           <div className="flex h-20 w-20 items-center justify-center rounded-full border border-border bg-card">
             <span className="font-display text-2xl font-medium text-highlight">
@@ -382,7 +382,7 @@ const Index = () => {
       </section>
 
       {/* FAQ */}
-      <section className="mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
+      <section className="landing-section mx-auto max-w-6xl px-6 py-16 md:px-10 md:py-20">
         <h2 className="font-display text-2xl font-medium tracking-tight text-foreground md:text-3xl">
           Frequently asked questions
         </h2>

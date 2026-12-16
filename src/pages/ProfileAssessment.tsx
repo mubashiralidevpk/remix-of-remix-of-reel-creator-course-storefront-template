@@ -121,7 +121,7 @@ export default function ProfileAssessment() {
   if (loading) return <main className="flex min-h-screen items-center justify-center text-sm text-muted-foreground">Loading your assessment…</main>;
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="portal-shell min-h-screen bg-background">
       <header className="border-b border-border/60"><div className="mx-auto max-w-5xl px-6 py-5"><Link to="/dashboard" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4" />Student dashboard</Link></div></header>
       <div className="mx-auto max-w-5xl px-6 py-10 md:py-14">
         <p className="text-xs font-medium uppercase tracking-[0.18em] text-highlight">Personal growth</p>

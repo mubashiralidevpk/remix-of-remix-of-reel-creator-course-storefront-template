@@ -113,7 +113,7 @@ export default function Auth() {
   };
 
   return (
-    <main className="flex min-h-screen flex-col bg-background">
+    <main className="auth-shell flex min-h-screen flex-col bg-background">
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6 md:px-10">
         <Link to="/" className="font-display text-lg font-medium tracking-tight text-foreground">
           Zehni Safar
@@ -125,7 +125,7 @@ export default function Auth() {
       </header>
 
       <section className="flex flex-1 items-center justify-center px-6 py-12">
-        <div className="w-full max-w-md rounded-2xl border border-border bg-card p-7 md:p-9">
+        <div className="auth-card w-full max-w-md rounded-2xl border border-border bg-card p-7 md:p-9">
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-highlight">Student portal</p>
           <h1 className="font-display mt-3 text-3xl font-medium tracking-tight text-foreground">
             {modeTitles[mode]}

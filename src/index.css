@@ -4,91 +4,82 @@
 
 @layer base {
   :root {
-    --background: 0 0% 0%;
-    --foreground: 0 0% 100%;
+    --background: 252 46% 6%;
+    --foreground: 240 20% 98%;
 
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 100%;
+    --card: 252 36% 10%;
+    --card-foreground: 240 20% 98%;
 
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 100%;
+    --popover: 252 36% 10%;
+    --popover-foreground: 240 20% 98%;
 
-    --primary: 0 0% 100%;
-    --primary-foreground: 0 0% 0%;
+    --primary: 277 91% 67%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 258 28% 17%;
+    --secondary-foreground: 240 20% 98%;
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 64%;
+    --muted: 258 28% 15%;
+    --muted-foreground: 250 13% 69%;
 
-    --accent: 0 0% 15%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 258 28% 19%;
+    --accent-foreground: 240 20% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 20%;
-    --input: 0 0% 20%;
-    --ring: 0 0% 100%;
+    --border: 258 24% 22%;
+    --input: 258 24% 24%;
+    --ring: 278 91% 70%;
 
-    --radius: 0.75rem;
+    --radius: 0.9rem;
 
-    --sidebar-background: 0 0% 5%;
-    --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 0 0% 100%;
-    --sidebar-primary-foreground: 0 0% 0%;
-    --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 90%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 0 0% 100%;
+    --sidebar-background: 252 43% 8%;
+    --sidebar-foreground: 240 20% 94%;
+    --sidebar-primary: 277 91% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 258 28% 17%;
+    --sidebar-accent-foreground: 240 20% 94%;
+    --sidebar-border: 258 24% 19%;
+    --sidebar-ring: 278 91% 70%;
 
-    --products-bg: 0 0% 97%;
-    --products-card-bg: 0 0% 100%;
-    --products-text: 220 9% 12%;
-    --products-text-muted: 220 9% 46%;
+    --products-bg: 252 46% 6%;
+    --products-card-bg: 252 36% 10%;
+    --products-text: 240 20% 98%;
+    --products-text-muted: 250 13% 69%;
 
-    --highlight: 168 62% 52%;
-    --highlight-foreground: 0 0% 0%;
+    --highlight: 277 91% 67%;
+    --highlight-foreground: 0 0% 100%;
   }
 
   .dark {
-    --background: 0 0% 0%;
-    --foreground: 0 0% 100%;
-
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 100%;
-
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 100%;
-
-    --primary: 0 0% 100%;
-    --primary-foreground: 0 0% 0%;
-
-    --secondary: 0 0% 15%;
-    --secondary-foreground: 0 0% 100%;
-
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 64%;
-
-    --accent: 0 0% 15%;
-    --accent-foreground: 0 0% 100%;
-
+    --background: 252 46% 6%;
+    --foreground: 240 20% 98%;
+    --card: 252 36% 10%;
+    --card-foreground: 240 20% 98%;
+    --popover: 252 36% 10%;
+    --popover-foreground: 240 20% 98%;
+    --primary: 277 91% 67%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 28% 17%;
+    --secondary-foreground: 240 20% 98%;
+    --muted: 258 28% 15%;
+    --muted-foreground: 250 13% 69%;
+    --accent: 258 28% 19%;
+    --accent-foreground: 240 20% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 100%;
-
-    --border: 0 0% 20%;
-    --input: 0 0% 20%;
-    --ring: 0 0% 100%;
-
-    --sidebar-background: 0 0% 5%;
-    --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 0 0% 100%;
-    --sidebar-primary-foreground: 0 0% 0%;
-    --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 90%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 0 0% 100%;
+    --border: 258 24% 22%;
+    --input: 258 24% 24%;
+    --ring: 278 91% 70%;
+    --sidebar-background: 252 43% 8%;
+    --sidebar-foreground: 240 20% 94%;
+    --sidebar-primary: 277 91% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 258 28% 17%;
+    --sidebar-accent-foreground: 240 20% 94%;
+    --sidebar-border: 258 24% 19%;
+    --sidebar-ring: 278 91% 70%;
   }
 }
 
@@ -101,10 +92,356 @@
     @apply bg-background text-foreground;
     font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(ellipse at 82% 4%, hsl(276 75% 30% / 0.18), transparent 34rem),
+      radial-gradient(ellipse at 8% 32%, hsl(197 90% 30% / 0.08), transparent 32rem);
+    background-attachment: fixed;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  #root {
+    min-height: 100vh;
+    overflow-x: clip;
   }
 
   .font-display {
-    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
     font-optical-sizing: auto;
+  }
+}
+
+@layer components {
+  .rounded-lg.border.bg-card {
+    border-color: hsl(var(--border) / 0.8);
+    background-image: linear-gradient(145deg, hsl(258 38% 13% / 0.94), hsl(252 38% 9% / 0.96));
+    box-shadow: 0 18px 50px hsl(260 70% 3% / 0.22), inset 0 1px 0 hsl(0 0% 100% / 0.035);
+    transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+  }
+
+  .portal-shell > header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    border-color: hsl(var(--border) / 0.75);
+    background: hsl(252 45% 7% / 0.78);
+    backdrop-filter: blur(18px);
+  }
+
+  .portal-shell > div.mx-auto {
+    animation: page-enter 500ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+  }
+
+  .portal-shell .rounded-lg.border.bg-card:hover {
+    border-color: hsl(277 75% 68% / 0.3);
+    box-shadow: 0 22px 56px hsl(260 70% 3% / 0.3), 0 0 0 1px hsl(277 75% 68% / 0.04);
+  }
+
+  .portal-shell .grid > .rounded-lg.border.bg-card {
+    animation: card-enter 480ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+  }
+
+  .portal-shell .grid > .rounded-lg.border.bg-card:nth-child(2) { animation-delay: 60ms; }
+  .portal-shell .grid > .rounded-lg.border.bg-card:nth-child(3) { animation-delay: 120ms; }
+  .portal-shell .grid > .rounded-lg.border.bg-card:nth-child(4) { animation-delay: 180ms; }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:not(:disabled),
+  a {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  }
+
+  button:not(:disabled):active,
+  a.bg-highlight:active {
+    transform: translateY(1px) scale(0.99);
+  }
+
+  input,
+  textarea,
+  select {
+    color-scheme: dark;
+  }
+
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring) / 0.85);
+    outline-offset: 2px;
+  }
+
+  [role="tablist"] {
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .recharts-responsive-container {
+    min-width: 0;
+  }
+
+  ::selection {
+    color: hsl(var(--foreground));
+    background: hsl(var(--primary) / 0.38);
+  }
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.portal-intro {
+  position: relative;
+  isolation: isolate;
+}
+
+.portal-intro::before {
+  position: absolute;
+  z-index: -1;
+  inset: -2rem -1rem auto auto;
+  width: min(60vw, 32rem);
+  height: 18rem;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, hsl(277 78% 52% / 0.15), transparent 70%);
+  content: "";
+  pointer-events: none;
+}
+
+.portal-tabs {
+  border: 1px solid hsl(var(--border) / 0.85);
+  background: hsl(258 35% 12% / 0.8);
+}
+
+.portal-tabs [role="tab"][data-state="active"] {
+  background: linear-gradient(110deg, hsl(278 70% 48% / 0.36), hsl(197 75% 42% / 0.18));
+  box-shadow: inset 0 0 0 1px hsl(277 75% 68% / 0.2);
+}
+
+.auth-shell {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.auth-shell::before {
+  position: absolute;
+  z-index: -1;
+  top: 16%;
+  left: 50%;
+  width: min(90vw, 46rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, hsl(277 80% 54% / 0.16), hsl(197 85% 50% / 0.06) 42%, transparent 70%);
+  content: "";
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.auth-card {
+  border-color: hsl(276 50% 65% / 0.25);
+  background-image: linear-gradient(145deg, hsl(258 38% 14% / 0.96), hsl(252 40% 9% / 0.98));
+  box-shadow: 0 30px 90px hsl(260 80% 3% / 0.4), inset 0 1px 0 hsl(0 0% 100% / 0.05);
+  animation: page-enter 500ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.quiz-form label,
+.portal-shell details,
+.portal-shell [class*="border-border/"] {
+  transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.quiz-form label:hover,
+.portal-shell details:hover {
+  border-color: hsl(277 75% 68% / 0.42);
+  background-color: hsl(258 35% 18% / 0.42);
+}
+
+.portal-shell video {
+  box-shadow: 0 18px 56px hsl(260 80% 3% / 0.38);
+}
+
+.landing-page {
+  overflow: hidden;
+}
+
+.landing-page > header {
+  position: sticky;
+  top: 0.75rem;
+  z-index: 20;
+  margin-top: 0.75rem;
+  border: 1px solid hsl(276 55% 65% / 0.22);
+  border-radius: 999px;
+  background: hsl(252 45% 7% / 0.78);
+  box-shadow: 0 12px 40px hsl(260 70% 3% / 0.32), inset 0 1px 0 hsl(0 0% 100% / 0.06);
+  backdrop-filter: blur(18px);
+}
+
+.landing-hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.landing-hero::before {
+  position: absolute;
+  z-index: -1;
+  top: 2rem;
+  right: -14rem;
+  width: 42rem;
+  height: 42rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, hsl(277 87% 54% / 0.18), hsl(197 90% 48% / 0.06) 38%, transparent 68%);
+  content: "";
+  pointer-events: none;
+}
+
+.landing-hero h1 {
+  max-width: 13ch;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+}
+
+.landing-hero h1 em {
+  color: hsl(var(--primary));
+  font-style: normal;
+}
+
+.landing-page .profile-preview {
+  border-color: hsl(276 65% 68% / 0.28);
+  background:
+    radial-gradient(ellipse at 90% 0%, hsl(277 80% 58% / 0.14), transparent 52%),
+    linear-gradient(145deg, hsl(258 38% 14% / 0.97), hsl(252 40% 9% / 0.97));
+  box-shadow: 0 30px 90px hsl(260 80% 3% / 0.42), 0 0 0 1px hsl(276 65% 68% / 0.06);
+}
+
+.landing-page .landing-cta {
+  background-image: linear-gradient(110deg, hsl(278 92% 66%), hsl(197 92% 60%));
+  box-shadow: 0 10px 30px hsl(278 85% 58% / 0.25);
+}
+
+.landing-page .landing-section h2 {
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.landing-page .landing-section > div > div,
+.landing-page .landing-section > div > ol {
+  border-color: hsl(var(--border) / 0.75);
+}
+
+.landing-page .landing-section [class*="bg-card"] {
+  background-image: linear-gradient(145deg, hsl(258 38% 13% / 0.92), hsl(252 38% 9% / 0.95));
+}
+
+.landing-page a:focus-visible,
+.landing-page button:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .landing-page .profile-preview {
+    animation: panel-float 8s ease-in-out infinite;
+  }
+
+  @keyframes panel-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 4rem;
+  }
+
+  .portal-shell > header > div {
+    gap: 0.75rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .portal-shell > div.mx-auto {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .portal-shell [role="tablist"] {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .portal-shell [role="tab"] {
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+    font-size: 0.75rem;
+  }
+
+  .portal-shell .grid {
+    min-width: 0;
+  }
+
+  .portal-shell .grid > * {
+    min-width: 0;
+  }
+
+  .portal-shell .flex {
+    min-width: 0;
+  }
+
+  .portal-shell table {
+    min-width: 38rem;
+  }
+
+  .portal-shell input,
+  .portal-shell textarea,
+  .portal-shell select {
+    min-width: 0;
+  }
+
+  .portal-shell h1 {
+    overflow-wrap: anywhere;
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+
+  .portal-shell [role="tablist"] {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .landing-page > header {
+    top: 0.4rem;
+    margin-top: 0.4rem;
+    border-radius: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

@@ -75,7 +75,7 @@ export default function Quiz() {
   if (loading) return <main className="flex min-h-screen items-center justify-center text-sm text-muted-foreground">Loading quiz…</main>;
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="portal-shell min-h-screen bg-background">
       <header className="border-b border-border/60"><div className="mx-auto max-w-3xl px-6 py-5"><Link to="/dashboard" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4" />Student dashboard</Link></div></header>
       <div className="mx-auto max-w-3xl px-6 py-10 md:py-14">
         {error && <p role="alert" className="mb-6 rounded-lg border border-destructive/40 p-4 text-sm text-destructive">{error}</p>}
@@ -92,7 +92,7 @@ export default function Quiz() {
             ) : questions.length === 0 ? (
               <p className="mt-8 rounded-xl border border-border p-6 text-sm text-muted-foreground">This quiz has no questions yet. Please check back later.</p>
             ) : (
-              <form onSubmit={submit} className="mt-8 space-y-5">
+              <form onSubmit={submit} className="quiz-form mt-8 space-y-5">
                 {questions.map((question, index) => (
                   <Card key={question.id}>
                     <CardHeader><CardTitle className="text-base">Question {index + 1}</CardTitle><CardDescription>{question.prompt}</CardDescription></CardHeader>
